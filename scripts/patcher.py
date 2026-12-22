@@ -34,11 +34,19 @@ from pathlib import Path
 from typing import Dict, List, Optional, Tuple
 
 SCRIPT_DIR = Path(__file__).resolve().parent
-ROOT_DIR = SCRIPT_DIR.parent
-LOCALES_DIR = ROOT_DIR / "locales"
+if getattr(sys, "frozen", False):
+    BUNDLE_DIR = Path(getattr(sys, "_MEIPASS", Path(sys.executable).resolve().parent))
+    USER_DATA_DIR = Path(sys.executable).resolve().parent
+    RUNTIME_TEMPLATE_PATH = BUNDLE_DIR / "scripts" / "i18n_runtime.template.js"
+else:
+    BUNDLE_DIR = SCRIPT_DIR.parent
+    USER_DATA_DIR = SCRIPT_DIR.parent
+    RUNTIME_TEMPLATE_PATH = SCRIPT_DIR / "i18n_runtime.template.js"
+
+ROOT_DIR = USER_DATA_DIR
+LOCALES_DIR = BUNDLE_DIR / "locales"
 REGISTRY_PATH = LOCALES_DIR / "registry.json"
-DICT_DIR = ROOT_DIR / "dict"
-RUNTIME_TEMPLATE_PATH = SCRIPT_DIR / "i18n_runtime.template.js"
+DICT_DIR = USER_DATA_DIR / "dict"
 
 # 注入标记（同时兼容旧版 AGY_ZH_CN 标记）
 MARKER_START = "/* === AGY_I18N_PATCH_START === */"

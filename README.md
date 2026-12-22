@@ -14,6 +14,17 @@
 
 ---
 
+## 小白一键下载（推荐，免安装 Python）
+
+直接前往 [**Releases 最新版本**](https://github.com/stx9m88-png/antigravity-i18n/releases/latest) 下载 **`Antigravity-i18n-v2.0.0-win-x64.exe`**：
+1. 双击打开 `.exe`（纯原生桌面窗口，无需安装 Python，不弹浏览器、不闪黑框）。
+2. 完全退出 Antigravity（含右下角系统托盘）。
+3. 选择你要的语言（默认简体中文），点击 **「安装 / 切换」**，再重启 Antigravity 即可！
+
+> 安全提示：`.exe` 会在同目录自动生成 `.agy-zh-backup/` 原版备份，随时可一键无损还原英文。首次打开若 Windows SmartScreen 弹出提示，点击「更多信息 → 仍要运行」即可（代码 100% 开源透明，也可自行从源码构建）。
+
+---
+
 ## Supported Locales / 支持语言
 
 | Code | Language | Scope |

@@ -32,12 +32,21 @@ if sys.stdout is None:
 if sys.stderr is None:
     sys.stderr = open(os.devnull, "w", encoding="utf-8")
 
-ROOT_DIR = Path(__file__).resolve().parent
-SCRIPTS_DIR = ROOT_DIR / "scripts"
-DICT_DIR = ROOT_DIR / "dict"
-OPTIONAL_RULE_PATH = ROOT_DIR / "optional-rules" / "GEMINI.zh-CN.md"
+if getattr(sys, "frozen", False):
+    BUNDLE_DIR = Path(getattr(sys, "_MEIPASS", Path(sys.executable).resolve().parent))
+    USER_DATA_DIR = Path(sys.executable).resolve().parent
+else:
+    BUNDLE_DIR = Path(__file__).resolve().parent
+    USER_DATA_DIR = Path(__file__).resolve().parent
 
-sys.path.insert(0, str(SCRIPTS_DIR))
+ROOT_DIR = USER_DATA_DIR
+SCRIPTS_DIR = BUNDLE_DIR / "scripts"
+DICT_DIR = USER_DATA_DIR / "dict"
+OPTIONAL_RULE_PATH = BUNDLE_DIR / "optional-rules" / "GEMINI.zh-CN.md"
+APP_ICON_PATH = BUNDLE_DIR / "assets" / "app.ico"
+
+if not getattr(sys, "frozen", False):
+    sys.path.insert(0, str(SCRIPTS_DIR))
 import asar_tool  # noqa: E402
 import patcher  # noqa: E402
 
@@ -1121,14 +1130,9 @@ def _run_pyqt5(mutex: int) -> int:
             return txt.format(**kwargs) if kwargs else txt
 
         def _set_app_icon(self) -> None:
-            try:
-                asar = patcher.resolve_asar_path(None)
-                ico = asar.parent / "app.asar.unpacked" / "icon.ico"
-                if ico.is_file():
-                    self.setWindowIcon(QIcon(str(ico)))
-                    return
-            except Exception:
-                pass
+            if APP_ICON_PATH.is_file():
+                self.setWindowIcon(QIcon(str(APP_ICON_PATH)))
+                return
             self.setWindowIcon(QIcon(render_svg_pixmap(ICONS["brand"], 64)))
 
         def _build_ui(self) -> None:
