@@ -1,8 +1,8 @@
-# Antigravity i18n
+# Antigravity i18n — Google Antigravity（反重力）中文汉化包与多语言管理器
 
 <p align="center">
-  <strong>Non-destructive, reversible multi-language localization manager for Google Antigravity Desktop (v2.42.0)</strong><br />
-  面向 Google Antigravity 桌面端的非破坏性、可逆式多语言本地化管理器
+  <strong>面向 Google Antigravity（反重力）桌面端的非破坏性中文汉化包 / 多语言本地化管理器 · 支持简体中文 / 繁體中文 / 日本語 / 한국어</strong><br />
+  Non-destructive, reversible multi-language localization manager for Google Antigravity Desktop (v2.42.0)
 </p>
 
 <p align="center">
