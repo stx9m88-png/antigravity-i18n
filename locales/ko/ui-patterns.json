@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "description": "Antigravity Desktop 한국어 동적 정규식 템플릿",
+    "locale": "ko"
+  },
+  "patterns": [
+    { "pattern": "^Good to see you, (.+?)\\. What's next\\?$", "replace": "반갑습니다, $1님. 다음에 무엇을 해볼까요?" },
+    { "pattern": "^Welcome back, (.+?)\\.?$", "replace": "다시 오신 것을 환영합니다, $1님." },
+    { "pattern": "^Good morning, (.+?)\\. What's next\\?$", "replace": "좋은 아침입니다, $1님. 다음에 무엇을 해볼까요?" },
+    { "pattern": "^Good afternoon, (.+?)\\. What's next\\?$", "replace": "안녕하세요, $1님. 다음에 무엇을 해볼까요?" },
+    { "pattern": "^Good evening, (.+?)\\. What's next\\?$", "replace": "안녕하세요, $1님. 다음에 무엇을 해볼까요?" },
+    { "pattern": "^No agents running$", "replace": "실행 중인 에이전트 없음" },
+    { "pattern": "^(\\d+) agents? running$", "replace": "$1개 에이전트 실행 중" },
+    { "pattern": "^(\\d+) files? changed$", "replace": "$1개 파일 변경됨" },
+    { "pattern": "^(\\d+) tasks? running$", "replace": "$1개 작업 실행 중" },
+    { "pattern": "^(\\d+) tool calls?$", "replace": "도구 호출 $1회" },
+    { "pattern": "^(\\d+) seconds? ago$", "replace": "$1초 전" },
+    { "pattern": "^(\\d+) minutes? ago$", "replace": "$1분 전" },
+    { "pattern": "^(\\d+) hours? ago$", "replace": "$1시간 전" },
+    { "pattern": "^(\\d+) days? ago$", "replace": "$1일 전" },
+    { "pattern": "^Thought for (\\d+)s$", "replace": "$1초 동안 생각함" },
+    { "pattern": "^Worked for (\\d+)s$", "replace": "$1초 동안 실행됨" },
+    { "pattern": "^Resets in (\\d+)h (\\d+)m$", "replace": "$1시간 $2분 후 초기화" },
+    { "pattern": "^Resets in (\\d+)h$", "replace": "$1시간 후 초기화" },
+    { "pattern": "^Resets in (\\d+)m$", "replace": "$1분 후 초기화" },
+    { "pattern": "^Version ([\\d.]+(?:-[\\w.]+)?)$", "replace": "버전 $1" },
+    { "pattern": "^(\\d+)% remaining$", "replace": "$1% 남음" },
+    { "pattern": "^(\\d+)% used$", "replace": "$1% 사용됨" },
+    { "pattern": "^Delete \"(.+)\"\\?$", "replace": "\"$1\" 항목을 삭제하시겠습니까?" }
+  ]
+}

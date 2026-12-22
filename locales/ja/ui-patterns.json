@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "description": "Antigravity Desktop 日本語動的正規表現テンプレート",
+    "locale": "ja"
+  },
+  "patterns": [
+    { "pattern": "^Good to see you, (.+?)\\. What's next\\?$", "replace": "お帰りなさい、$1 さん。次は何をしますか？" },
+    { "pattern": "^Welcome back, (.+?)\\.?$", "replace": "おかえりなさい、$1 さん。" },
+    { "pattern": "^Good morning, (.+?)\\. What's next\\?$", "replace": "おはようございます、$1 さん。次は何をしますか？" },
+    { "pattern": "^Good afternoon, (.+?)\\. What's next\\?$", "replace": "こんにちは、$1 さん。次は何をしますか？" },
+    { "pattern": "^Good evening, (.+?)\\. What's next\\?$", "replace": "こんばんは、$1 さん。次は何をしますか？" },
+    { "pattern": "^No agents running$", "replace": "実行中のエージェントはありません" },
+    { "pattern": "^(\\d+) agents? running$", "replace": "$1 個のエージェントが実行中" },
+    { "pattern": "^(\\d+) files? changed$", "replace": "$1 個のファイルを変更" },
+    { "pattern": "^(\\d+) tasks? running$", "replace": "$1 個のタスクが実行中" },
+    { "pattern": "^(\\d+) tool calls?$", "replace": "ツール呼び出し $1 回" },
+    { "pattern": "^(\\d+) seconds? ago$", "replace": "$1 秒前" },
+    { "pattern": "^(\\d+) minutes? ago$", "replace": "$1 分前" },
+    { "pattern": "^(\\d+) hours? ago$", "replace": "$1 時間前" },
+    { "pattern": "^(\\d+) days? ago$", "replace": "$1 日前" },
+    { "pattern": "^Thought for (\\d+)s$", "replace": "$1 秒思考しました" },
+    { "pattern": "^Worked for (\\d+)s$", "replace": "$1 秒実行しました" },
+    { "pattern": "^Resets in (\\d+)h (\\d+)m$", "replace": "$1 時間 $2 分後にリセット" },
+    { "pattern": "^Resets in (\\d+)h$", "replace": "$1 時間後にリセット" },
+    { "pattern": "^Resets in (\\d+)m$", "replace": "$1 分後にリセット" },
+    { "pattern": "^Version ([\\d.]+(?:-[\\w.]+)?)$", "replace": "バージョン $1" },
+    { "pattern": "^(\\d+)% remaining$", "replace": "残り $1%" },
+    { "pattern": "^(\\d+)% used$", "replace": "$1% 使用済み" },
+    { "pattern": "^Delete \"(.+)\"\\?$", "replace": "「$1」を削除しますか？" }
+  ]
+}

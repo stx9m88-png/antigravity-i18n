@@ -1,0 +1,16 @@
+# Backups & local machine artifacts
+.agy-zh-backup/
+dict/override.json
+*.lnk
+*.log
+*.tmp
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db

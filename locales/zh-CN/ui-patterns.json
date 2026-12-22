@@ -1,0 +1,472 @@
+{
+  "_meta": {
+    "description": "Antigravity Desktop 简体中文动态正则模板",
+    "locale": "zh-CN"
+  },
+  "patterns": [
+    {
+      "pattern": "^Good to see you, (.+?)\\. What's next\\?$",
+      "replace": "很高兴见到你，$1。接下来想做什么？"
+    },
+    {
+      "pattern": "^Good morning, (.+?)\\. What's next\\?$",
+      "replace": "早上好，$1。接下来想做什么？"
+    },
+    {
+      "pattern": "^Good afternoon, (.+?)\\. What's next\\?$",
+      "replace": "下午好，$1。接下来想做什么？"
+    },
+    {
+      "pattern": "^Good evening, (.+?)\\. What's next\\?$",
+      "replace": "晚上好，$1。接下来想做什么？"
+    },
+    {
+      "pattern": "^Hi,? (.+?)\\. What's next\\?$",
+      "replace": "嗨，$1。接下来想做什么？"
+    },
+    {
+      "pattern": "^Hey,? (.+?)\\. What's next\\?$",
+      "replace": "嗨，$1。接下来想做什么？"
+    },
+    {
+      "pattern": "^Good to see you, (.+?)\\.$",
+      "replace": "很高兴见到你，$1。"
+    },
+    {
+      "pattern": "^Good to see you, (.+?)!$",
+      "replace": "很高兴见到你，$1！"
+    },
+    {
+      "pattern": "^Welcome back, (.+?)\\.$",
+      "replace": "欢迎回来，$1。"
+    },
+    {
+      "pattern": "^Welcome back, (.+?)!$",
+      "replace": "欢迎回来，$1！"
+    },
+    {
+      "pattern": "^Welcome, (.+?)\\.$",
+      "replace": "欢迎，$1。"
+    },
+    {
+      "pattern": "^Welcome, (.+?)!$",
+      "replace": "欢迎，$1！"
+    },
+    {
+      "pattern": "^Hello, (.+?)\\.$",
+      "replace": "你好，$1。"
+    },
+    {
+      "pattern": "^Hello, (.+?)!$",
+      "replace": "你好，$1！"
+    },
+    {
+      "pattern": "^Good morning, (.+?)\\.$",
+      "replace": "早上好，$1。"
+    },
+    {
+      "pattern": "^Good afternoon, (.+?)\\.$",
+      "replace": "下午好，$1。"
+    },
+    {
+      "pattern": "^Good evening, (.+?)\\.$",
+      "replace": "晚上好，$1。"
+    },
+    {
+      "pattern": "^What would you like to build, (.+?)\\?$",
+      "replace": "$1，今天想构建什么？"
+    },
+    {
+      "pattern": "^Ready when you are, (.+?)\\.$",
+      "replace": "$1，随时可以开始。"
+    },
+    {
+      "pattern": "^Let's build something, (.+?)\\.$",
+      "replace": "$1，一起构建点什么吧。"
+    },
+    {
+      "pattern": "^No agents running$",
+      "replace": "暂无智能体运行"
+    },
+    {
+      "pattern": "^(\\d+) agent running$",
+      "replace": "$1 个智能体运行中"
+    },
+    {
+      "pattern": "^(\\d+) agents running$",
+      "replace": "$1 个智能体运行中"
+    },
+    {
+      "pattern": "^(\\d+) file changed$",
+      "replace": "已更改 $1 个文件"
+    },
+    {
+      "pattern": "^(\\d+) files changed$",
+      "replace": "已更改 $1 个文件"
+    },
+    {
+      "pattern": "^(\\d+) task running$",
+      "replace": "$1 个任务运行中"
+    },
+    {
+      "pattern": "^(\\d+) tasks running$",
+      "replace": "$1 个任务运行中"
+    },
+    {
+      "pattern": "^(\\d+) subagent running$",
+      "replace": "$1 个子智能体运行中"
+    },
+    {
+      "pattern": "^(\\d+) subagents running$",
+      "replace": "$1 个子智能体运行中"
+    },
+    {
+      "pattern": "^(\\d+) tool call$",
+      "replace": "$1 次工具调用"
+    },
+    {
+      "pattern": "^(\\d+) tool calls$",
+      "replace": "$1 次工具调用"
+    },
+    {
+      "pattern": "^(\\d+) item selected$",
+      "replace": "已选择 $1 项"
+    },
+    {
+      "pattern": "^(\\d+) items selected$",
+      "replace": "已选择 $1 项"
+    },
+    {
+      "pattern": "^(\\d+) result$",
+      "replace": "$1 个结果"
+    },
+    {
+      "pattern": "^(\\d+) results$",
+      "replace": "$1 个结果"
+    },
+    {
+      "pattern": "^(\\d+) error$",
+      "replace": "$1 个错误"
+    },
+    {
+      "pattern": "^(\\d+) errors$",
+      "replace": "$1 个错误"
+    },
+    {
+      "pattern": "^(\\d+) warning$",
+      "replace": "$1 个警告"
+    },
+    {
+      "pattern": "^(\\d+) warnings$",
+      "replace": "$1 个警告"
+    },
+    {
+      "pattern": "^(\\d+) second ago$",
+      "replace": "$1 秒前"
+    },
+    {
+      "pattern": "^(\\d+) seconds ago$",
+      "replace": "$1 秒前"
+    },
+    {
+      "pattern": "^(\\d+) minute ago$",
+      "replace": "$1 分钟前"
+    },
+    {
+      "pattern": "^(\\d+) minutes ago$",
+      "replace": "$1 分钟前"
+    },
+    {
+      "pattern": "^(\\d+) hour ago$",
+      "replace": "$1 小时前"
+    },
+    {
+      "pattern": "^(\\d+) hours ago$",
+      "replace": "$1 小时前"
+    },
+    {
+      "pattern": "^(\\d+) day ago$",
+      "replace": "$1 天前"
+    },
+    {
+      "pattern": "^(\\d+) days ago$",
+      "replace": "$1 天前"
+    },
+    {
+      "pattern": "^(\\d+) week ago$",
+      "replace": "$1 周前"
+    },
+    {
+      "pattern": "^(\\d+) weeks ago$",
+      "replace": "$1 周前"
+    },
+    {
+      "pattern": "^(\\d+) month ago$",
+      "replace": "$1 个月前"
+    },
+    {
+      "pattern": "^(\\d+) months ago$",
+      "replace": "$1 个月前"
+    },
+    {
+      "pattern": "^(\\d+)s ago$",
+      "replace": "$1 秒前"
+    },
+    {
+      "pattern": "^(\\d+)m ago$",
+      "replace": "$1 分钟前"
+    },
+    {
+      "pattern": "^(\\d+)h ago$",
+      "replace": "$1 小时前"
+    },
+    {
+      "pattern": "^(\\d+)d ago$",
+      "replace": "$1 天前"
+    },
+    {
+      "pattern": "^Thought for (\\d+)s$",
+      "replace": "已思考 $1 秒"
+    },
+    {
+      "pattern": "^Thought for (\\d+)m (\\d+)s$",
+      "replace": "已思考 $1 分 $2 秒"
+    },
+    {
+      "pattern": "^Worked for (\\d+)s$",
+      "replace": "已执行 $1 秒"
+    },
+    {
+      "pattern": "^Worked for (\\d+)m (\\d+)s$",
+      "replace": "已执行 $1 分 $2 秒"
+    },
+    {
+      "pattern": "^Thinking for (\\d+)s\\.\\.\\.$",
+      "replace": "思考中（$1 秒）..."
+    },
+    {
+      "pattern": "^Resets in (\\d+)h (\\d+)m$",
+      "replace": "$1 小时 $2 分钟后重置"
+    },
+    {
+      "pattern": "^Resets in (\\d+)h$",
+      "replace": "$1 小时后重置"
+    },
+    {
+      "pattern": "^Resets in (\\d+)m$",
+      "replace": "$1 分钟后重置"
+    },
+    {
+      "pattern": "^Resets in (\\d+)d (\\d+)h$",
+      "replace": "$1 天 $2 小时后重置"
+    },
+    {
+      "pattern": "^Resets in (\\d+) days?$",
+      "replace": "$1 天后重置"
+    },
+    {
+      "pattern": "^Step (\\d+) of (\\d+)$",
+      "replace": "第 $1 / $2 步"
+    },
+    {
+      "pattern": "^Showing (\\d+) of (\\d+)$",
+      "replace": "显示 $1 / $2 项"
+    },
+    {
+      "pattern": "^Showing lines (\\d+)-(\\d+) of (\\d+)$",
+      "replace": "显示第 $1-$2 行（共 $3 行）"
+    },
+    {
+      "pattern": "^Open Antigravity$",
+      "replace": "打开 Antigravity"
+    },
+    {
+      "pattern": "^Version ([\\d.]+(?:-[\\w.]+)?)$",
+      "replace": "版本 $1"
+    },
+    {
+      "pattern": "^v([\\d.]+) available$",
+      "replace": "发现新版本 v$1"
+    },
+    {
+      "pattern": "^(\\d+)% remaining$",
+      "replace": "剩余 $1%"
+    },
+    {
+      "pattern": "^(\\d+)% used$",
+      "replace": "已使用 $1%"
+    },
+    {
+      "pattern": "^Delete \"(.+)\"\\?$",
+      "replace": "确定要删除「$1」吗？"
+    },
+    {
+      "pattern": "^Remove \"(.+)\"\\?$",
+      "replace": "确定要移除「$1」吗？"
+    },
+    {
+      "pattern": "^(\\d+)% of (.+) used$",
+      "replace": "已使用 $2 的 $1%"
+    },
+    {
+      "pattern": "^(\\d+) conversation(?:s)?$",
+      "replace": "$1 个对话"
+    },
+    {
+      "pattern": "^(\\d+) project(?:s)?$",
+      "replace": "$1 个项目"
+    },
+    {
+      "pattern": "^(\\d+) plugin(?:s)? installed$",
+      "replace": "已安装 $1 个插件"
+    },
+    {
+      "pattern": "^(\\d+) update(?:s)? available$",
+      "replace": "有 $1 个可用更新"
+    },
+    {
+      "pattern": "^Signed in as (.+)$",
+      "replace": "已登录：$1"
+    },
+    {
+      "pattern": "^Last updated (.+)$",
+      "replace": "最后更新：$1"
+    },
+    {
+      "pattern": "^(\\d+) line(?:s)? added$",
+      "replace": "新增 $1 行"
+    },
+    {
+      "pattern": "^(\\d+) line(?:s)? removed$",
+      "replace": "删除 $1 行"
+    },
+    {
+      "pattern": "^(\\d+) line(?:s)? changed$",
+      "replace": "修改 $1 行"
+    },
+    {
+      "pattern": "^(\\d+) file(?:s)? selected$",
+      "replace": "已选择 $1 个文件"
+    },
+    {
+      "pattern": "^(\\d+) unread$",
+      "replace": "$1 条未读"
+    },
+    {
+      "pattern": "^(\\d+) skill(?:s)?$",
+      "replace": "$1 个技能"
+    },
+    {
+      "pattern": "^(\\d+) rule(?:s)?$",
+      "replace": "$1 条规则"
+    },
+    {
+      "pattern": "^(\\d+) hook(?:s)?$",
+      "replace": "$1 个钩子"
+    },
+    {
+      "pattern": "^(\\d+) server(?:s)?$",
+      "replace": "$1 个服务器"
+    },
+    {
+      "pattern": "^(\\d+) automation(?:s)?$",
+      "replace": "$1 个自动化任务"
+    },
+    {
+      "pattern": "^(\\d+) task(?:s)?$",
+      "replace": "$1 个任务"
+    },
+    {
+      "pattern": "^(\\d+) tab(?:s)?$",
+      "replace": "$1 个标签页"
+    },
+    {
+      "pattern": "^(\\d+) comment(?:s)?$",
+      "replace": "$1 条批注"
+    },
+    {
+      "pattern": "^(\\d+) minute(?:s)?$",
+      "replace": "$1 分钟"
+    },
+    {
+      "pattern": "^(\\d+) hour(?:s)?$",
+      "replace": "$1 小时"
+    },
+    {
+      "pattern": "^(\\d+) day(?:s)?$",
+      "replace": "$1 天"
+    },
+    {
+      "pattern": "^(\\d+) week(?:s)?$",
+      "replace": "$1 周"
+    },
+    {
+      "pattern": "^(\\d+) month(?:s)?$",
+      "replace": "$1 个月"
+    },
+    {
+      "pattern": "^Every (\\d+) minute(?:s)?$",
+      "replace": "每 $1 分钟"
+    },
+    {
+      "pattern": "^Every (\\d+) hour(?:s)?$",
+      "replace": "每 $1 小时"
+    },
+    {
+      "pattern": "^Every (\\d+) day(?:s)?$",
+      "replace": "每 $1 天"
+    },
+    {
+      "pattern": "^Thinking for (\\d+)m (\\d+)s\\.\\.\\.$",
+      "replace": "思考中（$1 分 $2 秒）..."
+    },
+    {
+      "pattern": "^Ran for (\\d+)s$",
+      "replace": "已运行 $1 秒"
+    },
+    {
+      "pattern": "^Ran for (\\d+)m (\\d+)s$",
+      "replace": "已运行 $1 分 $2 秒"
+    },
+    {
+      "pattern": "^Resets on (.+)$",
+      "replace": "将于 $1 重置"
+    },
+    {
+      "pattern": "^Expires in (.+)$",
+      "replace": "$1 后过期"
+    },
+    {
+      "pattern": "^(\\d+) / (\\d+) selected$",
+      "replace": "已选择 $1 / $2"
+    },
+    {
+      "pattern": "^(\\d+) tool(?:s)? available$",
+      "replace": "$1 个可用工具"
+    },
+    {
+      "pattern": "^(\\d+) account(?:s)? connected$",
+      "replace": "已连接 $1 个账号"
+    },
+    {
+      "pattern": "^Are you sure you want to delete \\\"(.+)\\\"\\?$",
+      "replace": "确定要删除「$1」吗？"
+    },
+    {
+      "pattern": "^Are you sure you want to remove \\\"(.+)\\\"\\?$",
+      "replace": "确定要移除「$1」吗？"
+    },
+    {
+      "pattern": "^Are you sure you want to uninstall \\\"(.+)\\\"\\?$",
+      "replace": "确定要卸载「$1」吗？"
+    },
+    {
+      "pattern": "^(.+) wants to read your clipboard\\.$",
+      "replace": "$1 请求读取你的剪贴板。"
+    },
+    {
+      "pattern": "^Small holiday details through (.+)$",
+      "replace": "截至 $1 的节日小装饰"
+    }
+  ]
+}

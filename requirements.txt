@@ -1,0 +1,3 @@
+# Optional: enables the modern vector-icon PyQt5 native desktop GUI.
+# Without PyQt5, the manager falls back to built-in tkinter and CLI still works with zero dependencies.
+PyQt5>=5.15.0
